@@ -3,8 +3,8 @@
 Gem::Specification.new do |spec|
   spec.name = "toc_extract"
   spec.version = "0.1.0"
-  spec.authors = ["Arash Afshar"]
-  spec.email = ["arash.afshar.edu@gmail.com"]
+  spec.authors = [ "Arash Afshar" ]
+  spec.email = [ "arash.afshar.edu@gmail.com" ]
 
   spec.summary = "Extract table of contents from PDF files"
   spec.description = "A Ruby gem for extracting and parsing table of contents from PDF documents with bounding box information"
@@ -16,7 +16,7 @@ Gem::Specification.new do |spec|
   spec.metadata["source_code_uri"] = spec.homepage
 
   spec.files = Dir.glob("{lib}/**/*") + %w[README.md LICENSE.txt]
-  spec.require_paths = ["lib"]
+  spec.require_paths = [ "lib" ]
   spec.executables << "toc_extract"
 
   spec.add_dependency "pdf-reader", "~> 2.15"

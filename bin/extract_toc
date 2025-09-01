@@ -1,4 +1,4 @@
 #!/usr/bin/env ruby
 
-require 'toc_extract'
-puts TocExtract.hi(ARGV[0])
+require_relative '../lib/toc_extract'
+# TODO: create the cli version

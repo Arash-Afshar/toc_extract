@@ -5,4 +5,4 @@ class TocExtract
   end
 end
 
-require 'toc_extract/extractor'
+require_relative 'toc_extract/extractor'
