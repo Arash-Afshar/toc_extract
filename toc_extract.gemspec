@@ -17,7 +17,6 @@ Gem::Specification.new do |spec|
 
   spec.files = Dir.glob("{lib}/**/*") + %w[README.md LICENSE.txt]
   spec.require_paths = [ "lib" ]
-  spec.executables << "toc_extract"
 
   spec.add_dependency "pdf-reader", "~> 2.15"
   spec.add_dependency "pdf-reader-find_text", "~> 1.0"
